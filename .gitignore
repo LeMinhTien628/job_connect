@@ -1,0 +1,61 @@
+# Miscellaneous
+
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+
+# IntelliJ / Android Studio
+
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code
+
+.vscode/
+
+# Flutter / Dart
+
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub/
+build/
+
+# Android
+
+/android/.gradle/
+/android/captures/
+/android/local.properties
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# iOS
+
+/ios/Pods/
+/ios/.symlinks/
+/ios/Flutter/Flutter.framework
+/ios/Flutter/Flutter.podspec
+
+# Generated
+
+pubspec.lock
+
+# Environment variables
+
+.env
+
+# Firebase
+
+.firebase/
+firebase-debug.log*
+firebase-debug.*.log*

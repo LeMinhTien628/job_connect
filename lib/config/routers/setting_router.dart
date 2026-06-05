@@ -1,0 +1,111 @@
+import 'package:go_router/go_router.dart';
+import 'package:job_connect/config/navigation/app_navigation.dart';
+import 'package:job_connect/features/help/screens/help_screen.dart';
+import 'package:job_connect/features/help/screens/feedback_screen.dart';
+import 'package:job_connect/features/payments/screens/payment_screen.dart';
+import 'package:job_connect/features/settings/screens/about_screen.dart';
+import 'package:job_connect/features/settings/screens/change_password_screen.dart';
+import 'package:job_connect/features/settings/screens/privacy_screen.dart';
+import 'package:job_connect/features/settings/screens/security_screen.dart';
+import 'package:job_connect/features/settings/screens/settings_screen.dart';
+
+class SettingRouter {
+  SettingRouter._();
+
+  static final GoRoute routers = GoRoute(
+    path: '/setting',
+    pageBuilder: (context, state) {
+      final extraData = state.extra as Map<String, dynamic>;
+      final isLoggedIn = extraData['isLoggedIn'];
+      final idUser = extraData['idUser'];
+      return buildPageWithSlideTransition(
+          SettingScreen(
+          isLoggedIn: isLoggedIn, 
+          idUser: idUser
+        ),
+        state
+      );
+    },
+    routes: [
+
+      //   Trang giúp đỡ
+      GoRoute(
+        path: 'help',
+        pageBuilder: (context, state) {
+          return buildPageWithSlideTransition(
+            HelpScreen(),
+            state
+          );
+        },
+        routes: [
+          // Trang gửi phản hồi
+          GoRoute(
+            path: 'feedback',
+            pageBuilder: (context, state) {
+              return buildPageWithSlideTransition(
+                const FeedbackScreen(),
+                state
+              );
+            },
+          ),
+        ],
+      ),
+
+      //   Trang chính sách
+      GoRoute(
+        path: 'policy',
+        pageBuilder: (context, state) {
+          return buildPageWithSlideTransition(
+            PrivacyScreen(),
+            state
+          );
+        },
+      ),
+
+      //   Trang về chúng tôi
+      GoRoute(
+        path: 'about',
+        pageBuilder: (context, state) {
+          return buildPageWithSlideTransition(
+            AboutScreen(),
+            state
+          );
+        },
+      ),
+
+      //   Trang bảo mật
+      GoRoute(
+        path: 'payment',
+        pageBuilder: (context, state) {
+          return buildPageWithSlideTransition(
+            PaymentPage(),
+            state
+          );
+        },
+      ),
+
+      //   Trang bảo mật
+      GoRoute(
+        path: 'security',
+        pageBuilder: (context, state) {
+          return buildPageWithSlideTransition(
+            SecurityScreen(),
+            state
+          );
+        },
+        routes: [
+          // Trang đổi mật khẩu
+          GoRoute(
+            path: 'change-password',
+            pageBuilder: (context, state) {
+              return buildPageWithSlideTransition(
+                const ChangePasswordScreen(),
+                state
+              );
+            },
+          ),
+        ],
+      ),
+    ],
+  );
+}

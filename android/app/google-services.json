@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "766206097956",
+    "project_id": "unijbs-d95bc",
+    "storage_bucket": "unijbs-d95bc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:766206097956:android:b4bd24cb5eb7578171f6b1",
+        "android_client_info": {
+          "package_name": "com.example.job_connect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCT5e2_GGFGtkKgwbm-T42Fu04eUERzxn8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
