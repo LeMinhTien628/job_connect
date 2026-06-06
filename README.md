@@ -4,7 +4,7 @@ A recruitment mobile application built with **Flutter**, connecting **Candidates
 
 ---
 
-## Screenshots & Corresponding Features (from `assets/`)
+## Screenshots & Corresponding Features
 
 ### 1) Authentication
 
@@ -12,8 +12,8 @@ A recruitment mobile application built with **Flutter**, connecting **Candidates
   <img src="assets/screenshots/login_candidate_1.png" width="230"/>
   <img src="assets/screenshots/login_candidate_2.png" width="230"/>
   <img src="assets/screenshots/candidate_sign_up.png" width="230"/>
-  <img src="assets/screenshots/forget_password.png" width="230"/>
   <br/>
+  <img src="assets/screenshots/login_recruiter.png" width="230"/>
   <img src="assets/screenshots/recruiter_login_2.png" width="230"/>
 </p>
 
@@ -21,8 +21,8 @@ A recruitment mobile application built with **Flutter**, connecting **Candidates
 
 - Candidate login
 - Candidate sign up
-- Candidate forgot password
 - Recruiter login
+- Recruiter sign up
 
 ---
 
@@ -31,12 +31,14 @@ A recruitment mobile application built with **Flutter**, connecting **Candidates
 <p align="center">
   <img src="assets/screenshots/candidate_explore.png" width="230"/>
   <img src="assets/screenshots/candidate_explore_fillter.png" width="230"/>
+  <img src="assets/screenshots/detail_job.png" width="230"/>
 </p>
 
 **Features:**
 
 - Browse / explore jobs
 - Filter jobs by criteria
+- Job detail page
 
 ---
 
@@ -44,17 +46,13 @@ A recruitment mobile application built with **Flutter**, connecting **Candidates
 
 <p align="center">
   <img src="assets/screenshots/candidate_apply_job.png" width="230"/>
-  <img src="assets/screenshots/upload_cv.png" width="230"/>
   <img src="assets/screenshots/candidate_history_job.png" width="230"/>
-  <img src="assets/screenshots/detail_job.png" width="230"/>
 </p>
 
 **Features:**
 
 - Apply to a job
-- Upload CV
 - View application history
-- Job detail page
 
 ---
 
@@ -62,79 +60,38 @@ A recruitment mobile application built with **Flutter**, connecting **Candidates
 
 <p align="center">
   <img src="assets/screenshots/candidate_profile.png" width="230"/>
-  <img src="assets/screenshots/candidate_managent_cv.png" width="230"/>
   <img src="assets/screenshots/detail_profile.png" width="230"/>
+  <img src="assets/screenshots/candidate_managent_cv.png" width="230"/>
 </p>
 
 **Features:**
 
 - Candidate profile
-- Manage CVs
 - View candidate profile details
+- Manage CVs
 
 ---
 
-### 5) Candidate — Recruiter/Member Details & Communication
-
-<p align="center">
-  <img src="assets/screenshots/detail_candidate_recruiter.png" width="230"/>
-  <img src="assets/screenshots/message.png" width="230"/>
-  <img src="assets/screenshots/communication.png" width="230"/>
-</p>
-
-**Features:**
-
-- View details about candidate/recruiter
-- Direct messaging
-- Communication screens
-
----
-
-### 6) Recruiter — Manage Jobs & Recruitment Workflow
+### 5) Recruiter — Manage Jobs & Recruitment Workflow
 
 <p align="center">
   <img src="assets/screenshots/managent_job.png" width="230"/>
   <img src="assets/screenshots/managent_candidate.png" width="230"/>
-  <img src="assets/screenshots/recruiter_login_2.png" width="230"/>
-  <img src="assets/screenshots/detail_apply.png" width="230"/>
-  <img src="assets/screenshots/detail_report.png" width="230"/>
 </p>
 
 **Features:**
 
 - Manage jobs (create/update/list)
 - Manage candidates
-- View application details
-- View reports (if applicable)
 
 ---
 
-### 7) Recruiter — Social Feed & Posts
-
-<p align="center">
-  <img src="assets/screenshots/social_feed.png" width="230"/>
-  <img src="assets/screenshots/social_post.png" width="230"/>
-  <img src="assets/screenshots/social_profile.png" width="230"/>
-</p>
-
-**Features:**
-
-- Social feed
-- Social posts
-- Social profile view
-
----
-
-### 8) Social — Create/Update Posts, Comment, Report
+### 6) Recruiter — Create/Update Posts
 
 <p align="center">
   <img src="assets/screenshots/post_1.png" width="230"/>
   <img src="assets/screenshots/post_2.png" width="230"/>
   <img src="assets/screenshots/post_3.png" width="230"/>
-  <br/>
-  <img src="assets/screenshots/edit_post.png" width="230"/>
-  <img src="assets/screenshots/comment.png" width="230"/>
-  <img src="assets/screenshots/report.png" width="230"/>
 </p>
 
 **Features:**
@@ -146,23 +103,56 @@ A recruitment mobile application built with **Flutter**, connecting **Candidates
 
 ---
 
-### 9) Social — Admin/Moderation & Account Management (where applicable)
+### 7) Recruiter — Report
 
 <p align="center">
-  <img src="assets/screenshots/update_admin.png" width="230"/>
-  <img src="assets/screenshots/list_member.png" width="230"/>
-  <img src="assets/screenshots/remove_member.png" width="230"/>
+  <img src="assets/screenshots/report.png" width="230"/>
+  <img src="assets/screenshots/detail_report.png" width="230"/>
 </p>
 
 **Features:**
 
-- Admin update
-- Member list
-- Remove member
+- Generate reports
+- View report details
 
 ---
 
-### 10) Notifications & Payment (if enabled in app)
+### 8) Social — Message
+
+<p align="center">
+  <img src="assets/screenshots/social_feed.png" width="230"/>
+  <img src="assets/screenshots/social_post.png" width="230"/>
+  <img src="assets/screenshots/social_profile.png" width="230"/>
+  <br/>
+  <img src="assets/screenshots/comment.png" width="230"/>
+  <img src="assets/screenshots/message.png" width="230"/>
+</p>
+
+**Features:**
+
+- Social feed
+- Social posts
+- Social profile
+- Commenting
+- Messaging
+
+---
+
+### 9) Social —Communication
+
+<p align="center">
+  <img src="assets/screenshots/communication.png" width="230"/>
+  <img src="assets/screenshots/list_member.png" width="230"/>
+</p>
+
+**Features:**
+
+- Communication
+- Member list
+
+---
+
+### 10) Notifications & Payment
 
 <p align="center">
   <img src="assets/screenshots/notification.png" width="230"/>
@@ -172,26 +162,15 @@ A recruitment mobile application built with **Flutter**, connecting **Candidates
 
 **Features:**
 
-- Push notifications (FCM)
+- Notifications
 - Payment screen
 - Confirm payment
-
----
-
-## Assets (static)
-
-- Icons: `assets/icons/`
-- Images: `assets/images/`
-- Reactions: `assets/reactions/`
-- Audio: `assets/audio/`
-
----
 
 ## Tech Stack
 
 - **Frontend:** Flutter, Dart
 - **Backend & Services:** Firebase, Supabase, REST APIs
-- **Architecture (as stated in repo README earlier):** MVVM + Provider, Clean Architecture + Bloc
+- **State Management:** Provider
 
 ---
 
